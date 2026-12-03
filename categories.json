@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "categories": [
+    { "id": "all",       "name": "همه",                "nameEn": "ALL" },
+    { "id": "icecream",  "name": "بستنی‌ها",            "nameEn": "ICE CREAM" },
+    { "id": "cake",      "name": "کیک و دسر",           "nameEn": "CAKES & DESSERTS" },
+    { "id": "juice",     "name": "آبمیوه طبیعی",        "nameEn": "JUICES" },
+    { "id": "milkshake", "name": "میلک‌شیک و اسموتی",   "nameEn": "MILKSHAKES & SMOOTHIES" },
+    { "id": "special",   "name": "معجون و آیس‌پک",      "nameEn": "SPECIALS" },
+    { "id": "waffle",    "name": "وافل و سالاد میوه",   "nameEn": "WAFFLES & FRUIT SALADS" }
+  ]
+}
